@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.trendmule/trendmule",
+  "title": "Trendmule",
+  "description": "Rising Google and YouTube searches by country and topic, daily. Sign in with Trendmule.",
+  "version": "1.1.0",
+  "websiteUrl": "https://trendmule.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/trendmule/trendmule-mcp",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://trendmule.com/brand/png/trendmule-app-icon-180.png", "mimeType": "image/png", "sizes": ["180x180"] },
+    { "src": "https://trendmule.com/brand/png/trendmule-app-icon-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://trendmule.com/brand/png/trendmule-app-icon-1024.png", "mimeType": "image/png", "sizes": ["1024x1024"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trendmule.com/mcp"
+    }
+  ]
+}

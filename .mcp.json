@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "trendmule": {
+      "type": "http",
+      "url": "https://trendmule.com/mcp"
+    }
+  }
+}

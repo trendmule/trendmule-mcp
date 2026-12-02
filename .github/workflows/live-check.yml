@@ -1,0 +1,28 @@
+name: Live check
+
+# Checks the hosted server every day and on every change here: the handshake and tools answer without a token,
+# a tool call asks for sign-in, and the OAuth and server-card documents are in place.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  live-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate the JSON files
+        run: for f in server.json .mcp.json gemini-extension.json; do node -e "JSON.parse(require('fs').readFileSync('$f','utf8'))" && echo "$f ok"; done
+      - name: Check https://trendmule.com/mcp
+        run: node scripts/live-check.mjs https://trendmule.com/mcp

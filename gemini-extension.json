@@ -1,0 +1,10 @@
+{
+  "name": "trendmule",
+  "version": "1.1.0",
+  "description": "Rising Google and YouTube searches by country and topic, updated daily. Read-only remote MCP server; sign in with your Trendmule account.",
+  "mcpServers": {
+    "trendmule": {
+      "httpUrl": "https://trendmule.com/mcp"
+    }
+  }
+}
