@@ -52,8 +52,9 @@ check("client ID metadata documents", a.client_id_metadata_document_supported ==
 const card = await json(`${ORIGIN}/.well-known/mcp/server-card.json`);
 check("server card", card.status === 200 && card.body?.remotes?.[0]?.url === MCP && card.body?.tools?.length === EXPECTED_TOOLS.length, `HTTP ${card.status}`);
 
-const docs = await fetch(`${ORIGIN}/docs/mcp`);
-check("setup page", docs.status === 200, `HTTP ${docs.status}`);
+// the server's own address answers a plain visit with the page about it
+const docs = await fetch(MCP);
+check("setup page at the server's address", docs.status === 200 && (docs.headers.get("content-type") ?? "").includes("text/html"), `HTTP ${docs.status}`);
 
 console.log(failed ? `\n${failed} check(s) failed` : "\nall checks passed");
 process.exit(failed ? 1 : 0);

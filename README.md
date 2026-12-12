@@ -31,7 +31,7 @@ the live server; the server itself runs on trendmule.com and its code isn't publ
 Any other MCP client works the same way: it finds the sign-in page from the server's `401`. Clients that can't sign in
 can send a token made at [trendmule.com/account/mcp](https://trendmule.com/account/mcp) as `Authorization: Bearer tm_mcp_…`.
 
-Full guide: **[trendmule.com/docs/mcp](https://trendmule.com/docs/mcp)**
+Full guide: **[trendmule.com/mcp](https://trendmule.com/mcp)**
 
 ## Tools
 
@@ -45,13 +45,15 @@ All read-only. The assistant chooses them; you just ask.
 | `get_keyword` | One keyword in depth: weekly interest over the plan's window, its life label and why, growth over 30 days, 90 days and 12 months, monthly searches and where else it is rising |
 | `list_markets_and_topics` | The markets, topics, ranges and sources the other tools take |
 
-Try: *"What's breaking out in Germany today?"*, *"Which health searches are rising in the US this month, and which
+Try: *"What's rising worldwide today that I could make a video about?"*, *"What's breaking out in Germany today?"*, *"Which health searches are rising in the US this month, and which
 will last?"*, *"Is zone 2 cardio a fad or a steady climb?"*
 
 ## Plans
 
-A Trendmule plan is needed to call tools; connecting and listing the tools is free. Starter includes 2 tool calls a
-month to try it, Pro is unlimited. Up to 60 calls a minute per connected app. [Pricing](https://trendmule.com/pricing)
+Connecting and listing the tools is free. A free Trendmule account includes 5 tool calls a month on today's worldwide
+list (one email, no card); Starter has 50 calls a month in every market and time range; Pro is unlimited. A call your
+plan doesn't cover, or one that fails, doesn't count. Up to 60 calls a minute per connected app.
+[Pricing](https://trendmule.com/pricing)
 
 ## Sign-in and security
 

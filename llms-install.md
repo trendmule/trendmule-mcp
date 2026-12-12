@@ -21,5 +21,6 @@ Trendmule's MCP server is hosted; there is nothing to download, build or run, an
 3. If the client can't do OAuth, ask the user for a token from https://trendmule.com/account/mcp and send it as the
    header `Authorization: Bearer <token>`.
 
-Calling tools needs a Trendmule plan (Starter includes 2 calls a month; Pro is unlimited). Good first question to
-test it: "What's breaking out in the United States today?" (tool `get_todays_movers`).
+Calling tools needs a Trendmule account: a free one (one email, no card) includes 5 calls a month on today's worldwide
+list, Starter 50 in every market, Pro is unlimited. Good first question to test it: "What's rising worldwide today?"
+(tool `get_rising_keywords`).
