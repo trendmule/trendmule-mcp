@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.trendmule/trendmule",
   "title": "Trendmule",
-  "description": "Rising Google and YouTube searches by country and topic, daily. Sign in with Trendmule.",
-  "version": "1.1.0",
-  "websiteUrl": "https://trendmule.com/docs/mcp",
+  "description": "Rising Google and YouTube searches by country and topic, daily. Free account: 5 calls a month.",
+  "version": "1.2.0",
+  "websiteUrl": "https://trendmule.com/mcp",
   "repository": {
     "url": "https://github.com/trendmule/trendmule-mcp",
     "source": "github"
